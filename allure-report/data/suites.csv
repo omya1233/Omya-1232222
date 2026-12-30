@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13632","login","firefox","2026-12-14","failed","2026-12-14","","locators.spec.js","",""
+"","10431","loginwith valid data","firefox","2026-12-14","passed","2026-12-14","","loginpage.spec.js","",""
